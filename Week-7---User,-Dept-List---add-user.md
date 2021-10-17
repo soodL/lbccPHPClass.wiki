@@ -1,0 +1,1 @@
+I have been pretty far behind on the Learning Reflection Journal Entries up till now. By far behind I mean this is the first one I'm attempting. 
