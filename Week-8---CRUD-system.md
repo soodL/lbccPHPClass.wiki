@@ -17,3 +17,6 @@ Overall I have used the code from github then retyped it from the book and I am 
 From the perspective of coding, this seems like a huge amount of effort to display the data. Are programmers really supposed to put so much thought into it just to display a table? 
 
 From a performance perspective it looks like every time we click on the next button or a certain page, that is a new sql query. So if there are a total of 30 results, and each page displays 10 of them. To view the list we have to query the database 3 times. Is this efficient?
+
+## Passing user id
+When we talked about security we discussed that we should be using $_POST for security reasons but now we are now passing the User id around using $_GET so does that not impact the security of our system?
