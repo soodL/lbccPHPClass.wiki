@@ -3,7 +3,7 @@ The program can be accessed from the [View departments page](http://esseldemo.co
 
 In this weeks lesson I got more into the $_GET functionality because we are sending information back and forth between pages to support features like pagination. I have run through the program multiple times and am still confused for the following reasons:
 
-**## Calling the same page and passing different parameters**
+## Calling the same page and passing different parameters
 We started things off by creating a page then setting up a SELECT query which displays the info on to the page. That makes sense. 
 
 Then we started to call the same page and add a bunch of if statements to make the page display different information based on the parameters being passed. So on a single page we are:
@@ -13,7 +13,7 @@ Then we started to call the same page and add a bunch of if statements to make t
 
 Overall I have used the code from github then retyped it from the book and I am still unclear on what is doing what.
 
-**## The amount of effort**
+## The amount of effort
 From the perspective of coding, this seems like a huge amount of effort to display the data. Are programmers really supposed to put so much thought into it just to display a table? 
 
 From a performance perspective it looks like every time we click on the next button or a certain page, that is a new sql query. So if there are a total of 30 results, and each page displays 10 of them. To view the list we have to query the database 3 times. Is this efficient?
