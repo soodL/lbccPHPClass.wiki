@@ -22,7 +22,7 @@ As I was trying to display images which are uploaded at the time of new user cre
 
 After a lot of trial and error I managed to implement the logic that I pull the filename, then check to see if the file exists. If it does I display it, otherwise I simply display a placeholder. 
 
-# ### **Conclusion**
+# **Conclusion**
 As I write all this I'm realizing that these things do not actually sound that challenging. As I was implementing the various functionality I kept on running into small problems one after the other. These smaller issues ended up making the whole process frustrating because making a change in 1 part caused another part to also require updates. 
 
 Compounding all this was the challenge that when writing the code on VSCode, windows does not have the features for email sending or file uploading. So the code that I now have on my local machine and that running on the server is significantly different. 
